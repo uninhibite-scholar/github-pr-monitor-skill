@@ -1,0 +1,22 @@
+{
+  "name": "github-pr-monitor",
+  "version": "1.0.0",
+  "description": "Monitor GitHub Pull Request quality, CI status, and review progress",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "github",
+    "pull-request",
+    "monitor",
+    "ci",
+    "quality"
+  ],
+  "author": "uninhibite-scholar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/uninhibite-scholar/github-pr-monitor-skill.git"
+  }
+}
